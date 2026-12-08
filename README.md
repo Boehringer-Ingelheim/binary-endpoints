@@ -1,4 +1,4 @@
-# Assessing Covariate-Adjusted Risk Differences in Clinical Trials with Small Samples
+# Assessing Covariate-Adjusted Risk Differences in Small-Sample Clinical Trials
 
 This repository contains all code required to reproduce the simulation study and figures presented in the manuscript.
 
@@ -63,7 +63,7 @@ This will:
 - render the supplementary computational document.
 
 **Please note:** Depending on the available computing resources, execution may require substantial computation time. 
-To facilitate reproducibility, the simulated data are archived on Zenodo and publicly available from https://doi.org/10.5281/zenodo.21371937. 
+To facilitate reproducibility, the simulated data are archived on Zenodo and publicly available from https://doi.org/10.5281/zenodo.24966984. 
 To run the script without repeating the simulation, you need to change the options of the `runSimulation` code chunk. 
 Specifically, set `eval: false` and add a new code chunk to read in the archived raw data and save them in an object named `res`:
 
@@ -76,7 +76,7 @@ res <- readRDS(<filename>)
 All data used in the analyses are generated directly from code contained in this repository.
 No patient-level data, proprietary datasets, or external data sources are required to reproduce the results.
 
-To facilitate reproducibility, the simulated data are archived on Zenodo and publicly available from https://doi.org/10.5281/zenodo.21371937. 
+To facilitate reproducibility, the simulated data are archived on Zenodo and publicly available from https://doi.org/10.5281/zenodo.24966984. 
 
 
 ## Manuscript Figures
@@ -113,7 +113,7 @@ and therefore must be present in the repository root directory.
 ## Computational Requirements
 
 The simulation workflow was developed for execution on a high-performance computing (HPC) cluster. 
-The default configuration assumes access to a large number of compute cores (1800 concurrent jobs were available for the original analyses).
+The default configuration assumes access to a large number of compute cores (1125 concurrent jobs were available for the original analyses).
 
 Users reproducing the analyses in a different environment will need to modify the cluster configuration and adjust the number of parallel jobs accordingly. Depending on available computational resources, this may substantially increase execution time.
 
